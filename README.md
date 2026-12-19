@@ -1,7 +1,7 @@
 # Spider-Pop · 蜘蛛侠复古漫画主题
 
 把 DeepSeek Harness 变成一页铺满画面的复古美式漫画。  
-**v6.3.0** · 适配桌面端与手机浏览器（DSH Web）· 素材全部内置，无需联网。
+**v6.3.1** · 适配桌面端与手机浏览器（DSH Web）· 素材全部内置，无需联网。
 
 ![桌面首页：铺满屏幕的蜘蛛侠复古漫画拼贴](assets/screenshots/desktop-hero.webp)
 
