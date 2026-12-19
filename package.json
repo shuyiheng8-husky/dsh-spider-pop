@@ -1,0 +1,52 @@
+{
+  "name": "dsh-spider-pop",
+  "version": "6.3.0",
+  "description": "Spider-Pop: a full-bleed retro Spider-Man comic theme for DeepSeek Harness, with desktop, Web and mobile-browser layouts.",
+  "license": "MIT",
+  "author": "shuyiheng8-husky",
+  "type": "module",
+  "main": "./index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "assets",
+    "screenshots.json",
+    "README.md",
+    "安装说明.txt",
+    "LICENSE",
+    "SOURCES.txt"
+  ],
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "theme",
+    "spider-pop",
+    "comic"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shuyiheng8-husky/dsh-spider-pop.git"
+  },
+  "homepage": "https://github.com/shuyiheng8-husky/dsh-spider-pop#readme",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  }
+}

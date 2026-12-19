@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Spider-Pop comic theme",
+    "description": "Turns DeepSeek Harness into a retro comic page: full-bleed Spider-Man collage across the home and conversation views, translucent warm paper for the prose, ink-outlined bubbles and composer, a matching Windows caption row, and narrow-screen layouts for DSH Web on phones. All artwork is embedded and loaded locally; a light theme is recommended. Desktop and DSH Web verified with Harness 0.3.0-rc.4."
+  }
+}
